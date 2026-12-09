@@ -21,3 +21,4 @@ Our Solution
 <br>
 # To Know more... Click the Below Link
 https://www.canva.com/design/DAGdAKOFqNw/kmvJP55HRNLY-vgGbPEhow/view?utm_content=DAGdAKOFqNw&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hc4ac946be3
+[![Architecture diagram of karthik7srm/freelancer-management-system](https://gitdiagram.com/karthik7srm/freelancer-management-system/diagram.png)](https://gitdiagram.com/karthik7srm/freelancer-management-system?utm_source=readme&utm_medium=picture)
